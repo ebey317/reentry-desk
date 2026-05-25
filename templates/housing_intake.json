@@ -1,0 +1,18 @@
+{
+  "name": "Housing Intake",
+  "description": "Residential housing program intake and assessment",
+  "fields": {
+    "full_name": {"type": "text", "label": "Full Name"},
+    "date_of_birth": {"type": "date", "label": "Date of Birth"},
+    "phone": {"type": "text", "label": "Phone Number"},
+    "current_living_situation": {"type": "select", "label": "Current Living Situation", "options": ["Homeless", "Shelter", "Friend/Family", "Hotel", "Vehicle", "Institutional care"]},
+    "length_of_homelessness": {"type": "text", "label": "Length of Current Situation"},
+    "employment_status": {"type": "select", "label": "Employment Status", "options": ["Employed full-time", "Employed part-time", "Unemployed", "Disabled", "Student"]},
+    "monthly_income": {"type": "number", "label": "Monthly Income"},
+    "credit_history": {"type": "text", "label": "Credit History Notes"},
+    "eviction_history": {"type": "select", "label": "Prior Evictions", "options": ["No", "Yes"]},
+    "criminal_history": {"type": "select", "label": "Criminal History Disclosure", "options": ["No convictions", "Pending charges", "Prior convictions"]},
+    "references": {"type": "text", "label": "References (name/contact)"}
+  },
+  "required_fields": ["full_name", "date_of_birth", "current_living_situation"]
+}

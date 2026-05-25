@@ -1,0 +1,19 @@
+{
+  "name": "SSI (Supplemental Security Income)",
+  "description": "Social Security Supplemental Security Income application",
+  "fields": {
+    "full_name": {"type": "text", "label": "Full Name"},
+    "date_of_birth": {"type": "date", "label": "Date of Birth"},
+    "ssn": {"type": "text", "label": "Social Security Number"},
+    "address": {"type": "text", "label": "Current Address"},
+    "phone": {"type": "text", "label": "Phone Number"},
+    "disability_status": {"type": "select", "label": "Disability Status", "options": ["Blind", "Disabled", "Age 65+"]},
+    "disability_description": {"type": "text", "label": "Description of Disability/Condition"},
+    "medical_provider": {"type": "text", "label": "Primary Medical Provider"},
+    "monthly_expenses": {"type": "number", "label": "Monthly Expenses"},
+    "household_income": {"type": "number", "label": "Total Household Income"},
+    "resources": {"type": "number", "label": "Total Countable Resources"},
+    "employment_history": {"type": "text", "label": "Employment History"}
+  },
+  "required_fields": ["full_name", "date_of_birth", "ssn", "disability_status"]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Job Application",
+  "description": "Standard employment application form",
+  "fields": {
+    "full_name": {"type": "text", "label": "Full Name"},
+    "email": {"type": "email", "label": "Email Address"},
+    "phone": {"type": "text", "label": "Phone Number"},
+    "position_title": {"type": "text", "label": "Position Title"},
+    "employment_type": {"type": "select", "label": "Seeking", "options": ["Full-time", "Part-time", "Contract", "Temporary"]},
+    "desired_start_date": {"type": "date", "label": "Desired Start Date"},
+    "years_experience": {"type": "number", "label": "Years of Experience"},
+    "education_level": {"type": "select", "label": "Education Level", "options": ["High school", "Some college", "Associate degree", "Bachelor's degree", "Master's degree", "Other"]},
+    "certifications": {"type": "text", "label": "Relevant Certifications"},
+    "work_history": {"type": "text", "label": "Previous Employment (summarized)"},
+    "references": {"type": "text", "label": "Professional References"},
+    "criminal_history_disclosure": {"type": "select", "label": "Criminal History", "options": ["No convictions", "Yes, will discuss"]}
+  },
+  "required_fields": ["full_name", "email", "phone", "position_title"]
+}
