@@ -52,11 +52,30 @@ def save_client(profile: dict) -> None:
 
 
 def load_template(form_name: str) -> dict | None:
-    """Load form template by name."""
+    """Load form template by name, merged with base.json shared fields.
+
+    base.json fields come first; the specific template's fields override/extend.
+    Templates named 'base' are returned raw (no self-merge).
+    """
     path = TEMPLATES_DIR / f"{form_name}.json"
-    if path.exists():
-        return json.loads(path.read_text())
-    return None
+    if not path.exists():
+        return None
+    template = json.loads(path.read_text())
+    if form_name == "base":
+        return template
+
+    base_path = TEMPLATES_DIR / "base.json"
+    if base_path.exists():
+        base = json.loads(base_path.read_text())
+        # Merge: base fields first, template-specific fields extend/override
+        merged_fields = {**base.get("fields", {}), **template.get("fields", {})}
+        # Required fields: union of both lists
+        merged_required = list(dict.fromkeys(
+            base.get("required_fields", []) + template.get("required_fields", [])
+        ))
+        template = {**template, "fields": merged_fields, "required_fields": merged_required}
+
+    return template
 
 
 # ---------------------------------------------------------------------------

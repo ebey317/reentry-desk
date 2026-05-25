@@ -1,0 +1,21 @@
+{
+  "name": "Base Client Fields",
+  "description": "Shared fields present across all reentry forms. Templates extend this — do not use directly.",
+  "fields": {
+    "full_name":       {"type": "text",   "label": "Full Legal Name"},
+    "date_of_birth":   {"type": "date",   "label": "Date of Birth",          "sensitive": true},
+    "ssn":             {"type": "text",   "label": "Social Security Number",  "sensitive": true},
+    "address":         {"type": "text",   "label": "Current Address"},
+    "city":            {"type": "text",   "label": "City"},
+    "state":           {"type": "text",   "label": "State"},
+    "zip":             {"type": "text",   "label": "ZIP Code"},
+    "phone":           {"type": "text",   "label": "Phone Number"},
+    "email":           {"type": "email",  "label": "Email Address"},
+    "employment_status": {
+      "type": "select",
+      "label": "Employment Status",
+      "options": ["Employed full-time", "Employed part-time", "Unemployed", "Self-employed", "Disabled", "Retired", "Student"]
+    }
+  },
+  "required_fields": ["full_name", "phone"]
+}
