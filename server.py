@@ -8,7 +8,7 @@ import json
 from datetime import datetime
 from pathlib import Path
 
-from mcp.server.fastmcp import FastMCP
+from mcp.server.mcpserver import MCPServer
 
 # Paths
 BASE_DIR = Path(__file__).parent
@@ -17,7 +17,7 @@ TEMPLATES_DIR = BASE_DIR / "templates"
 CLIENTS_DIR.mkdir(exist_ok=True)
 TEMPLATES_DIR.mkdir(exist_ok=True)
 
-mcp = FastMCP("reentry-desk")
+mcp = MCPServer("reentry-desk")
 
 KNOWN_FORMS = [
     "snap_enrollment",
