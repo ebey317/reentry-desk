@@ -1,5 +1,8 @@
 # reentry-desk
 
+> **⚠️ Legacy / No longer maintained**
+>
+> This repository is no longer under active development. The code remains available for reference, but no new features, bug fixes, or dependency updates are planned.
 An MCP server + HTTP bridge for managing client intake and form completion across reentry programs. Built to pair with browser automation tools so case workers can onboard clients and fill program forms without touching a database.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
