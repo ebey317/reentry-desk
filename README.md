@@ -5,7 +5,7 @@
 > This repository is no longer under active development. The code remains available for reference, but no new features, bug fixes, or dependency updates are planned.
 An MCP server + HTTP bridge for managing client intake and form completion across reentry programs. Built to pair with browser automation tools so case workers can onboard clients and fill program forms without touching a database.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: All rights reserved](https://img.shields.io/badge/License-All%20rights%20reserved-red.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue)](requirements.txt)
 [![MCP](https://img.shields.io/badge/MCP-FastMCP-green)](https://github.com/modelcontextprotocol)
 
@@ -126,4 +126,4 @@ make test
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+Copyright © 2026 Master AI (Elijah Wilkins). All rights reserved. See [LICENSE](LICENSE).
